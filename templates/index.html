@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+    <title>Gender Detection</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static',
+          filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>
+        Gender Detection System
+    </h1>
+
+    <div class="card">
+
+        <img
+        src="{{ url_for('video_feed') }}"
+        width="800">
+
+    </div>
+
+    <div class="buttons">
+
+        <a href="/results">
+            <button>
+                View Results
+            </button>
+        </a>
+
+    </div>
+
+</div>
+
+</body>
+</html>
